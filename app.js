@@ -429,7 +429,7 @@ function drawBackground() {
   fillRect(430, 200, 32, 7, "#646875");
   fillRect(442, 207, 8, 12, "#646875");
 
-  drawText("FILA DE FÃS", 106, 175, "#a8d7e8");
+  drawText("FILA DE F", 106, 175, "#a8d7e8");
   fillRect(90, 351, 455, 3, "#edbf61");
   for (const x of [180, 280, 380, 480]) {
     fillRect(x, 347, 5, 10, "#edbf61");
